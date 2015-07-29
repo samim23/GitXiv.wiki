@@ -5,7 +5,7 @@ Welcome to the GitXiv wiki!
 * General thoughts on direction & curation coming soon on this wiki to start the conversation.
 
 ## Issue Pages
-We hope you will help out GitXiv by adding your thoughts, ideas, bugfixes to the [issue page], (https://github.com/samim23/GitXiv/issues).
+We hope you will help out GitXiv by adding your thoughts, ideas, bugfixes to the [issue page](https://github.com/samim23/GitXiv/issues).
 
 Issues are a great way to openly discuss how to take GitXiv further, by discussing the vision, or by fixing bugs.
 For clarity please use one out of the following issue labels for your "issue":
