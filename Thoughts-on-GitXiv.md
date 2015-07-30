@@ -2,7 +2,7 @@
 
 ##Goals
 The goal of GitXiv is to promote **Collaborative Open Computer Science**.
-- Motivate more researchers to share their code together with their articles, setting this as the de facto standard of true open science. This makes scientific findings truly replicable, strengthen scientific objectivity, as well as increase the pace of discovery and innovation. 
+- Motivate more researchers to share their code together with their articles, setting this as the de facto standard. This makes scientific findings truly replicable, strengthen scientific objectivity, as well as increase the pace of discovery and innovation. 
 - Embrace public education & participation to raise the general quality of debate and Promote trends that oppose tendencies towards patenting and privatisation.
 
 ##Direction
