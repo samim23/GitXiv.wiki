@@ -1,3 +1,5 @@
+# Initial Thoughts by [Samim](http://twitter.com/samim)
+
 ##Goals
 The goal of GitXiv is to promote Collaborative Open Computer Science. To further elaborate on this:
 - Motivate more researchers to share their code together with their articles, setting this as the de facto standard of true open science. This makes scientific findings truly replicable, strengthen scientific objectivity, as well as increase the pace of discovery and innovation. 
@@ -28,7 +30,7 @@ The goal of GitXiv is to promote Collaborative Open Computer Science. To further
 
 `Real challenge: instead of seeing empathy as a personal virtue, design a medium that engenders empathy by default. Empathy results from seeing and understanding the larger system that you and others are embedded in, seeing WHY others act as they do. A medium can show context and connections. Without context, you assume ill intentions in others. With context, you can think systemically.` - [Bret Victor](http://worrydream.com/) - [source](https://twitter.com/worrydream/status/620006734757691392)
 
-## On Curation and Provenance by [Neil Lawrence](http://inverseprobability.com)
+# On Curation and Provenance by [Neil Lawrence](http://inverseprobability.com)
 
 Congrats on a great system! 
 
