@@ -28,7 +28,7 @@ The goal of GitXiv is to promote Collaborative Open Computer Science. To further
 
 `Real challenge: instead of seeing empathy as a personal virtue, design a medium that engenders empathy by default. Empathy results from seeing and understanding the larger system that you and others are embedded in, seeing WHY others act as they do. A medium can show context and connections. Without context, you assume ill intentions in others. With context, you can think systemically.` - [Bret Victor](http://worrydream.com/) - [source](https://twitter.com/worrydream/status/620006734757691392)
 
-## On Curation and Provenance
+## On Curation and Provenance by [Neil Lawrence](http://inverseprobability.com)
 
 Congrats on a great system! 
 
