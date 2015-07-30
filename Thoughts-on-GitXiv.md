@@ -7,7 +7,7 @@ The goal of GitXiv is to promote Collaborative Open Computer Science. To further
 - Embrace public education & participation to raise the general quality of debate.
 
 ##Direction
-- On the software level, GitXiv is Open-Source and invites anybody to participate in its development.
+- GitXiv is Open-Source and invites anybody to participate in its development.
 - Further more, the aim is to establish an “open direction” model, where direction decisions are made collaboratively.
 - This might be unachievable in larger communities, but can work well in the limited context of a hyper niche community.
 - We are not optimising for user-growth or data-mining users.
