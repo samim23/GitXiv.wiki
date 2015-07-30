@@ -12,7 +12,7 @@ The goal of GitXiv is to promote **Collaborative Open Computer Science**.
 
 ##Curation
 - The primary trade off with any user generated content site, is between "high entropy, dynamic information flow" VS "low entropy, static information store".
-- We are not aiming at creating a flawless archive, selecting a dynamic info flow model instead.
+- GitXiv is not aiming at creating a flawless archive, it is closer to a dynamic info flow model.
 - The down sides of this model are in-perfect syntaxes, duplicates, low resolution categorisation.
 - The benefits are support of high through-put, ease of use for users and greater public participation.
 - Signal to noise issues can be addressed down the line with machine learning, collaborative filtering and *follower* approaches.
@@ -21,8 +21,8 @@ The goal of GitXiv is to promote **Collaborative Open Computer Science**.
 ##Namespace
 - The namespace (categories) is directly shaped by the community. Request can be made via Github issues and peer-reviewed/discussed there.
 - The primary namespace is based on widely agreed on terms for techniques used in open computer science.
-- We opt for a relatively shallow, but manageable namespace convention. 
-- We Inviting people to fork the projects for further specialisation. As a GitXiv of GitXiv´s is a solvable aggregation problem.
+- GitXiv opts for a relatively shallow, but manageable namespace convention. 
+- GitXiv invites people to fork the project for further specialisation. As a GitXiv of GitXiv´s is a solvable aggregation problem.
  
 ##Design Philosophy 
 - GitXiv design is optimising for collaborative discovery and empathic communication.  
