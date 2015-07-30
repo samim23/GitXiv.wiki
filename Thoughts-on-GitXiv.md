@@ -17,7 +17,7 @@ The goal of GitXiv is to promote Collaborative Open Computer Science. To further
 - The benefits are support of high through-put, ease of use for users and greater public participation.
 - Knowing who to ask about a problem is more important then remembering where to find something.
 
-#Namespace
+##Namespace
 - The namespace (categories) is directly shaped by the community. Request can be made via Github issues and peer-reviewed/discussed there.
 - The primary namespace is based on widely agreed on terms for techniques used in open computer science.
 - We opt for a relatively shallow, but manageable namespace convention. 
