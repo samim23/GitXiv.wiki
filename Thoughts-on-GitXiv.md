@@ -15,7 +15,7 @@ The goal of GitXiv is to promote Collaborative Open Computer Science. To further
 ##Curation
 - The primary trade off with any user generated content site, is between "high entropy, dynamic information flow" VS "low entropy, static information store".
 - We are not aiming at creating a flawless archive, selecting a dynamic info flow model instead.
-- The down sides of this model are in-perfect syntaxes, duplicates, low resolution categorisation and higher error rates.
+- The down sides of this model are in-perfect syntaxes, duplicates, low resolution categorisation and signal to noise issues.
 - The benefits are support of high through-put, ease of use for users and greater public participation.
 - **Knowing who to ask about a problem is more important then remembering where to find something.**
 
