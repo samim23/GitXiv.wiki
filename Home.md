@@ -1,6 +1,6 @@
 #Welcome to the GitXiv wiki!
 
-* We will use this space, to discuss ideas on direction & curation for GitXiv.com
+* We will use this space, to discuss ideas related to GitXiv.com
 * The aim is, to keep this website as open as possible and let the community shape its future.
 * Thoughts on direction & curation conversation is [here](https://github.com/samim23/GitXiv/wiki/Thoughts-on-GitXiv).
 
