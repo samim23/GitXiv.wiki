@@ -43,7 +43,7 @@ In my humble opinion, real data will always be "noisy". Data = noise, and that's
 Your experience of learning more from people at NIPS, instead of the papers presented, undoubtedly has much to do with the fact that most papers appear ahead of conferences or journals at arxiv, a really good thing if you ask me! We hope that GitXiv can also play a role in this: Interesting people to express their opinion, discussing the "cool bits" of particular papers, but also very important: lessening the distance between articles and code, which I believe is, together with releasing the underlying data (sets), fundamental to open science. Exciting times!
 
 # Noise reduction tools [Samim (samim)](http://twitter.com/samim)
-Some useful tools for noise reduction which GitXiv currently offers:
+Neil´s post is food for thought. While it processes, here is a list of useful tools for noise reduction which GitXiv currently offers:
 
 ##Subscribe to comments
 ![Subscribe to comments](https://i.imgur.com/7Bkl84m.jpg)
