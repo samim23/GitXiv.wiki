@@ -16,7 +16,6 @@ The goal of GitXiv is to promote **Collaborative Open Computer Science**.
 - The down sides of this model are in-perfect syntaxes, duplicates, low resolution categorisation.
 - The benefits are support of high through-put, ease of use for users and greater public participation.
 - Signal to noise issues can be addressed down the line with machine learning, collaborative filtering and *follower* approaches.
-- **Knowing who to ask about a problem is more important then remembering where to find something.**
 
 ##Namespace
 - The namespace (categories) is directly shaped by the community. Request can be made via Github issues and peer-reviewed/discussed there.
@@ -26,6 +25,7 @@ The goal of GitXiv is to promote **Collaborative Open Computer Science**.
  
 ##Design 
 - GitXiv design is optimising for collaborative discovery and empathic communication.  
+- *Knowing who to ask about a problem is more important then remembering where to find something.*
 
 `Real challenge: instead of seeing empathy as a personal virtue, design a medium that engenders empathy by default. Empathy results from seeing and understanding the larger system that you and others are embedded in, seeing WHY others act as they do. A medium can show context and connections. Without context, you assume ill intentions in others. With context, you can think systemically.` - [Bret Victor](http://worrydream.com/) - [source](https://twitter.com/worrydream/status/620006734757691392)
 
