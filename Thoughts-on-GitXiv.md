@@ -1,5 +1,5 @@
 # Initial Thoughts by [Samim](http://twitter.com/samim)
-Feel free to edit this page and add your comments.
+Feel free to edit this page and add your comments at the bottom.
 
 ##Goals
 The goal of GitXiv is to promote **Collaborative Open Computer Science**.
