@@ -68,4 +68,4 @@ Another major feature of review that emerged for me in the recent NIPS process w
 # On subjectivity & experience design. by [Samim](http://twitter.com/samim)
 
 ### Extending the model. 
-![models](https://i.imgur.com/z3sx1Hw.jpg)
+![models](https://i.imgur.com/9CN5J39.jpg)
