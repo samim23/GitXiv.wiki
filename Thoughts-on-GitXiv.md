@@ -48,11 +48,15 @@ Neil´s post is great food for thought. While it processes, here is a list of us
 
 # Further thoughts by [Neil](http://inverseprobability.com)
 
-### Pre-publication: The Good
+### Pre-publication
 
-I think pre-publication has positives and negatives. In the early days, I felt it was all good. Why? Because I feel there are problems with standard peer review processes. In particular reviewers seem to be more concerned by their role as gate-keepers than by their role as space-curators. The gate-keeper role is the role that ensures that work of lower technical quality doesn't enter (think door-man or bouncer in a night club). But the space-curator role is the one that ensures the space is filled with interesting and relevant pieces of work (think museum or art gallery curator). Both roles are important but it is easier to tell when you are doing the first one, so I think people focus more on that. This means that the technical bar becomes too high and the ideas bar too low. Pre-publication ensured that these really cool ideas get published and aren't delayed by 'bouncers', who don't have a broad understanding of the field and its objectives.
+I think pre-publication has positives and negatives.
 
-### Pre-publication: The Bad
+#### The Good
+
+In the early days, I felt it was all good. Why? Because I feel there are problems with standard peer review processes. In particular reviewers seem to be more concerned by their role as gate-keepers than by their role as space-curators. The gate-keeper role is the role that ensures that work of lower technical quality doesn't enter (think door-man or bouncer in a night club). But the space-curator role is the one that ensures the space is filled with interesting and relevant pieces of work (think museum or art gallery curator). Both roles are important but it is easier to tell when you are doing the first one, so I think people focus more on that. This means that the technical bar becomes too high and the ideas bar too low. Pre-publication ensured that these really cool ideas get published and aren't delayed by 'bouncers', who don't have a broad understanding of the field and its objectives.
+
+#### The Bad
 
 However, now that the field has become a centre of media focus we are seeing results pre-published that are incorrect or misleading. [We are seeing attention drawn to these results by press releases from companies, and reports that claim major breakthroughs](http://inverseprobability.com/2015/06/12/ai-cheating-scandal/) (particularly in the media-friendly domain of vision ... and I mean media-friendly because pictures are nice to look at, so they work well in the news). These results are also being promoted in social media. They are distorting the scientific process by introducing a celebrity-culture. This is particularly damaging to a growing field because if incomers only focus on what the celebrities are saying, they are missing a large section of the picture. There would also seem to be an incentive to flood the system with more and more results because this makes your papers more likely to be read. 
 
