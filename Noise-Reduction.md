@@ -1,4 +1,4 @@
-**List of GitXiv noise reduction tools:**
+#List of GitXiv noise reduction tools:
 
 ##Subscribe to comments
 ![Subscribe](https://i.imgur.com/7Bkl84m.jpg)
