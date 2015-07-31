@@ -1,6 +1,6 @@
 ##GitXiv noise reduction tools
 
-##Subscribe to comments
+##Subscribe to comment threads
 ![Subscribe](https://i.imgur.com/7Bkl84m.jpg)
 
 ##User pages and feeds
