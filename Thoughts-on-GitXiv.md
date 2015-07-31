@@ -69,4 +69,6 @@ Another major feature of review that emerged for me in the recent NIPS process w
 
 ### Extending the model
 ![models](https://i.imgur.com/LhGl3JC.jpg)
+
+##The Subjectivity of the Experience
 ![models](http://i.imgur.com/lImEQrS.jpg)
