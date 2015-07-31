@@ -69,3 +69,4 @@ Another major feature of review that emerged for me in the recent NIPS process w
 
 ### Extending the model
 ![models](https://i.imgur.com/LhGl3JC.jpg)
+![models](http://i.imgur.com/lImEQrS.jpg)
