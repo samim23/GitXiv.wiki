@@ -67,5 +67,8 @@ Another major feature of review that emerged for me in the recent NIPS process w
 
 # Visual notes, reflecting on Neil's "Further thoughts". by [Samim](http://twitter.com/samim)
 
+### Extending the model
 ![models](https://i.imgur.com/LhGl3JC.jpg)
 
+### Defining the model
+![models](https://i.imgur.com/bKVBBk3.jpg)
