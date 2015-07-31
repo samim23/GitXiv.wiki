@@ -17,6 +17,7 @@ The goal of GitXiv is to promote **Collaborative Open Computer Science**.
 - The down sides of this model are in-perfect syntaxes, duplicates, low resolution categorisation.
 - The benefits are support of high through-put, ease of use for users and greater public participation.
 - Signal to noise issues can be addressed down the line with machine learning, collaborative filtering and *follower* approaches.
+- One of the core ideas is not to create copies of channels which already work well, ie. github and arxiv.
 
 ##Namespace
 - The namespace (categories) is directly shaped by the community. Request can be made via Github issues and peer-reviewed/discussed there.
