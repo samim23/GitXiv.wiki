@@ -67,8 +67,5 @@ Another major feature of review that emerged for me in the recent NIPS process w
 
 # Visual notes, reflecting on Neil's "Further thoughts". by [Samim](http://twitter.com/samim)
 
-### Extending the model
-![models](https://i.imgur.com/LhGl3JC.jpg)
-
-### Subjectivity of Experience
-![models](http://i.imgur.com/lImEQrS.jpg)
+### Extending the model & thoughts on subjectivity of experience
+![models](https://i.imgur.com/z3sx1Hw.jpg)
