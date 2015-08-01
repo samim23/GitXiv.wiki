@@ -14,7 +14,7 @@ The goal of GitXiv is to promote **Collaborative Open Computer Science**.
 ##Curation
 - A trade off that user generated content sites have to make, is between "high entropy, dynamic information flow" VS "low entropy, static information store".
 - GitXiv is not aiming at creating a flawless archive, it is closer to a dynamic flow.
-- The down sides of this model are in-perfect syntaxes, duplicates, low resolution categorisation.
+- The down sides of this model are imperfect syntaxes, duplicates, low resolution categorisation.
 - The benefits are support of high through-put, ease of use for users and greater public participation.
 - Signal to noise issues can be addressed down the line with machine learning, collaborative filtering and *follower* approaches.
 - One of the core ideas is not to create copies of channels which already work well, ie. github and arxiv.
@@ -67,3 +67,7 @@ Another major feature of review that emerged for me in the recent NIPS process w
 
 # On subjectivity & experience design. by [Samim](http://twitter.com/samim)
 ![models](https://i.imgur.com/cm3q8RO.jpg)
+
+# Things to look at [from Titus](http://ivory.idyll.org/blog/)
+
+* [Selected Papers network](https://selectedpapers.net/) (see [publication on basic idea](http://www.ncbi.nlm.nih.gov/pubmed/22291635))
