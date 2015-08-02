@@ -73,5 +73,4 @@ Another major feature of review that emerged for me in the recent NIPS process w
 * [Selected Papers network](https://selectedpapers.net/) (see [publication on basic idea](http://www.ncbi.nlm.nih.gov/pubmed/22291635))
 
 # The cycle of collaborative open computer science by [Samim](http://twitter.com/samim)
-![models](https://i.imgur.com/cm3q8RO.jpg)
 ![models](https://i.imgur.com/gRCMLl2.jpg)
