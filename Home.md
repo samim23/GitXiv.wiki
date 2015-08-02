@@ -2,7 +2,7 @@
 
 * We will use this space, to discuss ideas related to GitXiv.com
 * The aim is, to keep the site as open as possible and let the community shape its future.
-* Thoughts on direction & curation conversation is [here](https://github.com/samim23/GitXiv/wiki/Thoughts-on-GitXiv).
+* Read the [Thoughts on direction & curation conversation](https://github.com/samim23/GitXiv/wiki/Thoughts-on-GitXiv).
 
 ## Issue Pages
 We hope you will help out GitXiv by adding your thoughts, ideas, bugfixes to the [issue page](https://github.com/samim23/GitXiv/issues).
