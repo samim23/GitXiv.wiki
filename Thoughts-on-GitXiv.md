@@ -81,3 +81,16 @@ Pre-publication model (like arXiv or GitXiv) certainly can be very useful if (1)
 One way that I think it deserves explorations is collaboration between conventional publication models (mainly CS conferences) and emerging pre-publication models (say, arXiv). For example, a double-blind conference like NIPS will accept submissions from open research at arXiv, subject to the condition that reviews, meta-reviews and rebuttals appear along with the manuscript at arXiv after the reviewing period (no matter the paper got accepted or rejected). In such way, the community resources that already sit in conventional publication models can be reused by pre-publication models. The manuscript that gets rejected from one conference will have to address the main concerns publicly available at arXiv before resending to a new conference. Unfair or unjustified reviews could be criticized thereafter openly if the work draws enough interests from community after being public, hence helping high quality or impactful work to be accepted in the future. 
 
 Comparing to decentralized open model like ICLR, arXiv acts as a data center of research work and archives valuable discussions. It is like a commercial exhibition where new products get released firstly, comments are collected, while their qualities are throughly evaluated and certified by individual expert agents (CS conferences). Integrated with the inputs from academia, pre-publication models can avoid certain flaws that Neil has mentioned before. 
+
+
+# Reply to Jianbo Ye. by [Samim](http://twitter.com/samim)
+Have you had the chance to read Neils latest blog post on the topic?
+http://inverseprobability.com/2015/08/03/Responding-to-Reviewer-Comments/
+
+Generally speaking, i´m personally even more interested by the bigger picture. Questions like: how to raise global education levels dramatically, increase awareness of inter-connectedness, promote open knowledge exchange and oppose growing privatisation and patenting trends. I see the success of such ideas as key ingredient, to solve any number of pressing global problems. 
+
+Our vision statement is informed by these big ideas. Realistically achieving these goals in one generation, forces us to think outside of the box quite a bit. True interdisciplinary thinking might get us a long way - respectfully including approaches from science & academia, industry, hacking, communication and social engineering.
+
+As i posted on the wiki, empathic communities are a topic of great interest in this context. I arrive at this notion by first principles thinking.
+Empathy defined as "the ability to see one self embedded in a greater system, and act accordingly". 
+Designing systems where the objective function is increasing empathy in humans is a great cause, i wish more people would seek to solve.
