@@ -74,3 +74,9 @@ Another major feature of review that emerged for me in the recent NIPS process w
 
 # A virtuous cycle by [Samim](http://twitter.com/samim)
 ![models](https://i.imgur.com/gRCMLl2.jpg)
+
+## Suggestions to fix the flaw of pre-publication model
+Pre-publication model (like arXiv or GitXiv) certainly can be very useful if (1) it can draw enough efforts from community (2) papers (as well as surrounding work including codes, etc.) are throughly discussed and reviewed openly. However, I find it contradicts the fact that existing publication models already consume a lot community resources. Researchers already have a lot papers to review (if not in each season), reviewers lack incentives to provide extra comments to pre-publication model.
+
+One way that I think it deserves explorations is collaboration between conventional publication models (mainly CS conferences) and emerging pre-publication models (say, arXiv). For example, a double-blind conference like NIPS will accept submissions from open researches at arXiv, subject to the condition that reviews, meta-reviews and rebuttals appear along with the manuscript at arXiv after the reviewing period (no matter the paper got accepted or rejected). In such way, the community resources that already sit in conventional publication models can be reused by pre-publication models. The manuscript that gets rejected from one conference will have to address the main concerns publicly available at arXiv before resending to a new conference. Unfair reviews could be criticized thereafter openly if the work draws the interests from community after being public, hence helping high quality work to be accepted in the future. 
+
