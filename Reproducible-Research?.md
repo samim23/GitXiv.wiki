@@ -3,7 +3,7 @@ _Feel free to edit this page and add your comments at the bottom._
 **The GitXiv experiment started with a few base assumptions:**  
 
 1. Science is a team sport.  
-2. Scientific results must be reproducible and publicly accessible for network effects to unfold fully.  
+2. Scientific results must be reproducible and publicly accessible for network effects to fully unfold.  
 3. A open community of researchers, exchanging ideas is more valuable then a silo/blackbox culture.  
 
 GitXiv is a platform to highlight both established and new work. A forum to share & discuss research, that tries to live up to the scientific standard of full reproducibility. What constitutes a definition of "fully reproducible research" is a matter of ongoing debate. GitXiv aims to proactively contribute to this discussion, towards a working definition.
