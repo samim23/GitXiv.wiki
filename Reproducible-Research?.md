@@ -1,8 +1,11 @@
-With the GitXiv project Samim and I hope to be many things: A platform to highlight both established and new work, to be a forum to discuss research articles, and a place where what "counts" as research lives up to the scientific standard of fully reproducible research.<br/>
-<br/>
-What is "reproducible" research however is of course a matter of ongoing debate and also has proved harder to find a good working definition of. This is important to us, as this is the main guiding principle in deciding to publish work here at GitXiv, or not. Research can be extremely exciting and amazing, but if it's not reproducible we can't really evaluate how amazing or great it "really" is. <br/>
-<br/>
-We hope to spur a discussion on what could be a working definition of "reproducible" research, worthy of the name "science" and which we without doubt can publish as such at GitXiv. One of the core ways how we believe this can be solved to only publish work where the academic article is freely available online (preferably arXiv, but mainly just not behind a pay wall), as well as the implementation/code (preferably GitHub, but again this can be basically anywhere). We believe this is the easiest way to make sure research can in all cases be verified, and especially will also speed up the rate of scientific discovery. We believe science is a team sport, where competition, but also collaboration should work hand in hand.
+The GitXiv experiment started with a few base assumptions: 
+1. Science is a team spot, where competition, but also collaboration should work hand in hand.  
+2. Scientific results must be reproducible and publicly accessible for network effects to unfold fully.  
+3. A open community of researchers, exchanging ideas is more valuable then a silo information store.  
+
+GitXiv is a platform to highlight both established and new work. A forum to share & discuss research, that tries to live up to the scientific standard of full reproducibility. What constitutes a definition of "fully reproducible research" is a matter of ongoing debate. GitXiv aims to proactively contribute to this discussion, towards a working definition, worthy of the name "collaborative open computer science".
+
+A core principle of GitXiv is to only publish work where the academic article is freely available online (preferably arXiv, but mainly just not behind a pay wall), as well as the implementation/code (preferably GitHub, or other Git hosts) and accompanying data. We believe science is a team sport, where competition, but also collaboration should work hand in hand.
 <br/>
 Some of the issues we're not sure of how to deal with fully yet, and would love to have more input are:<br/>
 <br/>
