@@ -10,7 +10,7 @@ A core principle of GitXiv is to only publish work where the academic article is
 
 Naturally, there are many unresolved issues and questions that GitXiv´s model raises. We invite the community to explore these collaboratively.
 
-**What about:**<br/><br/>
+**Cases**<br/><br/>
 **A. complementary papers where some code on GitHub refers to one of them, but the code could just as well (with some minor changes perhaps) be used to implement the other paper ?**<br/>
 <br/>
 Unsure yet what to do here. As of now "papers" are the primary starting point, all other pieces of information are connected to (links, code, comments, etc). We might find a workable way to have a higher level entity, ie with the [Autoencoding Variational Bayes-post](http://gitxiv.com/posts/HLWGLLZALt8ZCLp6m/auto-encoding-variational-bayes) which refers to the work by [Kingma & Welling 2014](http://arxiv.org/abs/1312.6114), there's another related implementation by [Rezende et al 2014](http://arxiv.org/abs/1401.4082).<br/>
