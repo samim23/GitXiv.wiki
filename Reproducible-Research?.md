@@ -1,4 +1,5 @@
-The GitXiv experiment started with a few base assumptions: 
+The GitXiv experiment started with a few base assumptions:   
+
 1. Science is a team spot, where competition, but also collaboration should work hand in hand.  
 2. Scientific results must be reproducible and publicly accessible for network effects to unfold fully.  
 3. A open community of researchers, exchanging ideas is more valuable then a silo information store.  
