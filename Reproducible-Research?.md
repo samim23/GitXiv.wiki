@@ -4,7 +4,7 @@ _This is an open debate. Feel free to edit this page and add your comments at th
 
 1. Science is a team sport. Collaborators & competitors should work hand in hand.
 2. Scientific results must be reproducible and publicly accessible to verify the works scientific merits and for network effects to fully unfold.   
-3. A open community of researchers exchanging ideas accelerates the innovation/knowledge cycle.
+3. A open community of researchers exchanging ideas accelerates the innovation/knowledge cycle and helps raise the general education levels.
 
 GitXiv is a platform to highlight both established and new work. A forum to share & discuss research, that tries to live up to the scientific standard of full reproducibility. What constitutes a definition of "fully reproducible research" is a matter of ongoing debate. GitXiv aims to proactively contribute to this discussion, towards a working definition.
 
