@@ -12,12 +12,14 @@ A core principle of GitXiv is to only publish work where the academic article is
 
 Naturally, there are many unresolved issues and questions that GitXiv´s model raises. We invite the community to explore these collaboratively.
 
-**Cases**<br/><br/>
-**A. complementary papers where some code on GitHub refers to one of them, but the code could just as well (with some minor changes perhaps) be used to implement the other paper ?**<br/>
-<br/>
-Unsure yet what to do here. As of now "papers" are the primary starting point, all other pieces of information are connected to (links, code, comments, etc). We might find a workable way to have a higher level entity, ie with the [Autoencoding Variational Bayes-post](http://gitxiv.com/posts/HLWGLLZALt8ZCLp6m/auto-encoding-variational-bayes) which refers to the work by [Kingma & Welling 2014](http://arxiv.org/abs/1312.6114), there's another related implementation by [Rezende et al 2014](http://arxiv.org/abs/1401.4082).<br/>
-Should we here include the Rezende paper only if their <i>exact</i> code is available online, or are the implementations on GitHub made by [Joost van Amersfoort](https://github.com/y0ast/Variational-Autoencoder) or [Ajay Talati](https://github.com/AjayTalati/VAE-Torch) enough? Even though they in turn specifically refer to the Kingma & Welling paper only, and also <i>are</i> different in some important regards to the Rezende et al Paper ?<br/>
-<br/>
-**B. papers which code is online, but the underlying data used for its evaluation might be "restricted access" (ie can be requested by accredited researchers only), "costly" (ie the dataset has to be bought), or in some cases just not available at all ?**<br/>
-<br/>
+##Cases
+
+**1. Open-Source code refers to one research paper only, but could be used (with minor changes) to implement related paper as well.**  
+
+This is part of an ongoing discussion. As of now "papers" are the primary starting point, all other pieces of information are connected to (links, code, comments, etc). We might find a workable way to have a higher level entity, ie with the [Autoencoding Variational Bayes-post](http://gitxiv.com/posts/HLWGLLZALt8ZCLp6m/auto-encoding-variational-bayes) which refers to the work by [Kingma & Welling 2014](http://arxiv.org/abs/1312.6114), there's another related implementation by [Rezende et al 2014](http://arxiv.org/abs/1401.4082).  
+
+Should we here include the Rezende paper only if their <i>exact</i> code is available online, or are the implementations on GitHub made by [Joost van Amersfoort](https://github.com/y0ast/Variational-Autoencoder) or [Ajay Talati](https://github.com/AjayTalati/VAE-Torch) enough? Even though they in turn specifically refer to the Kingma & Welling paper only, and also <i>are</i> different in some important regards to the Rezende et al Paper ?
+
+**2. Paper & Code are online, but underlying data used for its evaluation is "restricted access" (ie can be requested by accredited researchers only), "costly" (ie the dataset has to be bought), or in some cases just not available at all**  
+
 One easy way to solve this on a technical level is just by having special tags or categories for such "partial" replicatable research, but of course this doesnt solve the underlying problem of the research still not being fully verifiable.
