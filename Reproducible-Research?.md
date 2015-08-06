@@ -1,4 +1,4 @@
-_Feel free to edit this page and add your comments at the bottom._
+_This is an open debate. Feel free to edit this page and add your comments at the bottom._
 
 **The GitXiv experiment started with a few base assumptions:**  
 
