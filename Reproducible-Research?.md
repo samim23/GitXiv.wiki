@@ -7,9 +7,9 @@ The GitXiv experiment started with a few base assumptions:
 GitXiv is a platform to highlight both established and new work. A forum to share & discuss research, that tries to live up to the scientific standard of full reproducibility. What constitutes a definition of "fully reproducible research" is a matter of ongoing debate. GitXiv aims to proactively contribute to this discussion, towards a working definition, worthy of the name "collaborative open computer science".
 
 A core principle of GitXiv is to only publish work where the academic article is freely available online (preferably arXiv, but mainly just not behind a pay wall), as well as the implementation/code (preferably GitHub, or other Git hosts) and accompanying data. We believe science is a team sport, where competition, but also collaboration should work hand in hand.
-<br/>
-Some of the issues we're not sure of how to deal with fully yet, and would love to have more input are:<br/>
-<br/>
+
+Naturally, there are many unresolved issues and questions that GitXiv´s model raises. We invite the community to explore these collaboratively.
+
 **What about:**<br/><br/>
 **A. complementary papers where some code on GitHub refers to one of them, but the code could just as well (with some minor changes perhaps) be used to implement the other paper ?**<br/>
 <br/>
