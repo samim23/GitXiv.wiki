@@ -120,4 +120,5 @@ The following core assumptions are made:
 - The system is usable for serious computation as well as play.
 - Designing with inputs, parameters, outputs and outcomes.
 
+**The following is a blueprint functionality mockup**
 ![deepoverflow](https://i.imgur.com/Cqc8dZP.png "deepoverflow")
