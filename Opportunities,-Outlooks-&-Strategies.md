@@ -74,10 +74,9 @@ While the deepoverflow vision sounds ambitious, our analysis suggest these goals
 ####Intelligent Blocks
 At the core of DeepOverflow, there is the notion of “Intelligent Blocks”. These are “Lego” like atomic units, containing open computer science libraries and their accompanying data-sets / models. They are prepared to be ready for usage, at the click of a button or API call. Each block runs on a separate, on-demand virtual machine instance. Blocks are highly modular and can be recombined, edited, forked and inspected with great ease.
 
-**Deepoverflow offers 3 standardized abstraction layers for all blocks:**  
-1. Code - 2. API - 3. Interface  
+Deepoverflow offers 3 standardised abstraction layers for all blocks:
+**Code, API and Interface**
 ![deepoverflow](https://i.imgur.com/1S7bPub.png "deepoverflow")
-
 
 ##1. CODE
 The source for the code layer is provided by the collaborative open computer science community. GitXiv has effectively illustrate the wide scope and availability of high quality open research. The power of this continuous stream of open-source libraries lies somewhat dormant though, due to missing standards, missing data, missing processes and accessibility issues.
