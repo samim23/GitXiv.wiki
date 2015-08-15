@@ -61,7 +61,7 @@ DeepOverflow is the project name for a pragmatic vision:
 
 The project's key goals are:  
 
-- Creating a platform for fully reproducible collaborative open computer science projects.
+- Creating a platform for fully reproducible collaborative open science projects.
 - Enabling the verification of scientific findings with great speed and convenience.
 - Building a “Lego of Intelligent Systems”. Open, Modular, Collaborative and Playful.
 - Enabling “remixing” of research and speeding up the pace of discovery & innovation.
