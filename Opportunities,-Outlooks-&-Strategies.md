@@ -70,12 +70,11 @@ The project's key goals are:
 While the deepoverflow vision sounds ambitious, our analysis suggest these goals are achievable within highly limited time and budget constraints. Primarily enabled by the power of the collaborative open computer science and declining prices of computational resources.
 
 ####Intelligent Blocks
-![deepoverflow](https://i.imgur.com/1S7bPub.png "deepoverflow")
-
 At the core of DeepOverflow, there is the notion of “Intelligent Blocks”. These are “Lego” like atomic units, containing open computer science libraries and their accompanying data-sets / models. They are prepared to be ready for usage, at the click of a button or API call. Each block runs on a separate, on-demand virtual machine instance. Blocks are highly modular and can be recombined, edited, forked and inspected with great ease.
 
+![deepoverflow](https://i.imgur.com/1S7bPub.png "deepoverflow")
 
-Deepoverflow offers 3 standardized abstraction layers for all blocks:  
+**Deepoverflow offers 3 standardized abstraction layers for all blocks:**  
 1. Code  
 2. API  
 3. Interface  
