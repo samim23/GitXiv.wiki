@@ -121,4 +121,6 @@ The following core assumptions are made:
 - Designing with inputs, parameters, outputs and outcomes.
 
 **The following is a blueprint functionality mockup**
+
+![deepoverflow](https://i.imgur.com/Bamg1TU.png "deepoverflow")
 ![deepoverflow](https://i.imgur.com/Cqc8dZP.png "deepoverflow")
