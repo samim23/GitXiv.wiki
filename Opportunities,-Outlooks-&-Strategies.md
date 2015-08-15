@@ -67,7 +67,7 @@ The project's key goals are:
 - Enabling “remixing” of research and speeding up the pace of discovery & innovation.
 - Opening up computer science processes to code illiterate people/disciplines.
 
-While the deepoverflow vision sounds ambitious, our analysis suggest these goals are achievable within highly limited time and budget constraints. Primarily enabled by the power of the collaborative open computer science and declining prices of computational resources.
+While the deepoverflow vision sounds ambitious, our analysis suggest these goals are achievable within highly limited time and budget constraints. Primarily enabled by collaborative open computer science and declining prices of computational resources.
 
 ![deepoverflow](https://i.imgur.com/vfmG437.png "deepoverflow")
 
