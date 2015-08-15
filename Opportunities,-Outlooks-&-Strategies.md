@@ -72,7 +72,7 @@ While the deepoverflow vision sounds ambitious, our analysis suggest these goals
 ![deepoverflow](https://i.imgur.com/vfmG437.png "deepoverflow")
 
 ####Intelligent Blocks
-At the core of DeepOverflow, there is the notion of “Intelligent Blocks”. These are standardised atomic units, containing open computer science libraries and their accompanying data-sets / models. They are prepared to be ready for usage, at the click of a button or API call. Each block runs on a separate, on-demand virtual machine instance. Blocks are highly modular and can be recombined, edited, forked and inspected with great ease.
+At the core of DeepOverflow, there is the notion of “Intelligent Blocks”. These are standardised atomic units, containing open computer science libraries and their accompanying data-sets / models. They are  ready for usage, at the click of a button or API call. Each block runs on a separate, on-demand virtual machine instance. Blocks are highly modular and can be recombined, edited, forked and inspected with great ease.
 
 Deepoverflow has 3 standardised abstraction layers:
 **Code, API and Interface**  
