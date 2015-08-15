@@ -57,7 +57,7 @@ Once you have the paper, the code and the data, research is reproducible but not
 
 #Project DeepOverflow
 DeepOverflow is the project name for a pragmatic vision:  
-**Fully reproducible, highly accessible, modular, collaborative open computer science.**
+**Fully reproducible, highly accessible, modular, collaborative open science.**
 
 The project's key goals are:  
 
